@@ -472,4 +472,4 @@ MIT — see [LICENSE](LICENSE)
 
 </div>
 
-Last updated: 2026-12-31 16:58:06 UTC
+Last updated: 2027-01-01 17:05:32 UTC
